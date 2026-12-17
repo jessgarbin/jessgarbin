@@ -1,66 +1,48 @@
-# Hi, I'm Jess Garbin 👋
+# Hi, I'm Jess Garbin
 
-**I use AI to make product teams ship better, faster, and with measurable impact.**
+I'm a product leader who started in design and now builds with AI agents. I take a problem from discovery to something people use, and I can prototype it myself before asking a team to commit to it.
 
-Head of Product at [PipeRun CRM](https://crmpiperun.com), currently building an AI-powered customer service agent from 0→1 and designing AI orchestration workflows that accelerate product experimentation end-to-end.
+Today I'm Head of Product at [PipeRun CRM](https://crmpiperun.com), in Porto Alegre, Brazil. I have 7+ years in product across B2B SaaS, fintech, travel and hospitality, in Brazil and the US.
 
-7+ years leading product strategy across SaaS B2B, fintech, travel, and hospitality — in Brazil and the US. Design background. I think in user flows before I think in features.
+## Selected results
 
----
+| Result | What I worked on | Where |
+| --- | --- | --- |
+| **2% to 50%** permission acceptance | Onboarding redesign | MGM Resorts |
+| **+4%** room bookings and **+7%** dining conversions | Discover tab redesign in the app | MGM Resorts |
+| **$4.52M** projected incremental annual revenue | Cross-sell of dining and shows | MGM Resorts |
+| **1 sprint to 1-2 days** to scope a feature | Design system overhaul | PipeRun |
+| **3.8 to 4.8** app store rating | Travel app | Hurb |
+| **+75%** delivery velocity | Kanban restructuring | Hurb |
+| **1 day to seconds**, with **+10%** conversion | Automated sign-up validation | Warren |
+| **R$500K** revenue in the first month | B2B investment platform | Warren |
 
-### 🤖 What I'm building now
+## What I do
 
-- Leading the development of an **AI customer service agent** at PipeRun (B2B SaaS CRM)
-- Using **Claude Code + AI orchestration** to accelerate discovery, scoping, and go-to-market
-- Built the entire **Product operating model from scratch** — playbooks, rituals, SLAs, templates — enabling weekly shipping with 2-quarter roadmap visibility
-- Exploring **AI-augmented product ops**: automated prioritization, intelligent triage, and AI-assisted spec writing
-- Led a **Design System overhaul** that reduced screens per solution by 2-3x and cut new feature scoping from 1 sprint to 1-2 days
+**Find what blocks conversion and fix it.** I have worked on sign-up, onboarding permissions, discovery and cross-sell. I look at the product data and at the screen itself, because I was a designer first.
 
----
+**Build the way a product team works.** At PipeRun I set up the product operating model from scratch, with playbooks, rituals, SLAs and templates. The team ships weekly and the company sees the roadmap two quarters ahead.
 
-### 📊 Key results
+**Turn design into speed.** The design system overhaul cut the number of screens per solution by 2 to 3 times.
 
-| What | Impact | Where |
-|------|--------|-------|
-| Cross-sell feature (dining + shows) | **$4.52M** projected incremental annual revenue | MGM Resorts |
-| Discover tab redesign | **+4% room bookings, +7% dining conversions**, $10K daily | MGM Resorts |
-| Onboarding permission redesign | **2% → 50%** acceptance rate (25x improvement) | MGM Resorts |
-| Kanban restructuring | **+75%** delivery velocity | Hurb |
-| App store rating strategy | **3.8 → 4.8** stars | Hurb |
-| Automated sign-up validation | **+10% conversion**, 1 day → seconds | Warren |
-| B2B investment platform launch | **R$500K** first-month revenue | Warren |
+**Put AI agents to work on product.** I delegate demand triage, specs, prototypes, code analysis, pull request review, data analysis and market research to agents. I set the rules, review what comes back and turn each correction into a new rule.
 
----
+**Prototype to decide.** I build working prototypes to compare options before development starts. I once made seven versions of the same one in a day.
 
-### 🛠 Toolkit
+## Something I built
 
-**AI & Automation**
+**[DoseSync](https://github.com/jessgarbin/dosesync)** is a Chrome extension that turns a medical prescription into recurring calendar reminders. You send a photo, a PDF or the text, review the medications, and it creates the events in Google or Outlook Calendar around your meal times.
 
-![Claude Code](https://img.shields.io/badge/Claude_Code-191919?style=flat-square&logo=anthropic&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=flat-square&logo=openai&logoColor=white)
-![NotebookLM](https://img.shields.io/badge/NotebookLM-4285F4?style=flat-square&logo=google&logoColor=white)
+I'm not an engineer, and I built it with Claude. It has no server, pasted text is read on your own computer without AI, and health data in progress expires after 4 hours.
 
-**Product & Analytics**
+## Background
 
-![Pendo](https://img.shields.io/badge/Pendo-232323?style=flat-square)
-![Mixpanel](https://img.shields.io/badge/Mixpanel-7856FF?style=flat-square&logo=mixpanel&logoColor=white)
-![Adobe Analytics](https://img.shields.io/badge/Adobe_Analytics-FF0000?style=flat-square&logo=adobe&logoColor=white)
-![GA4](https://img.shields.io/badge/GA4-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
-![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white)
+- Product Designer promoted to Product Manager at Warren
+- Visual Design at UFRGS, Graphic Design at St. John's University in New York, MBA in E-commerce and Digital Business at PUC-RS
+- Kanban System Design (KMP I), Agile Manager and OKR certifications
 
-**Design & Collaboration**
+**Tools:** Claude Code, Figma, GitHub Projects, Pendo, Mixpanel, Adobe Analytics, GA4, Metabase, Coda, Jira
 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![GitHub Projects](https://img.shields.io/badge/GitHub_Projects-181717?style=flat-square&logo=github&logoColor=white)
-![Coda](https://img.shields.io/badge/Coda-F46A54?style=flat-square)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
+## Let's talk
 
----
-
-### 🗺 Background
-
-- 🇧🇷🇺🇸 Worked in **Brazil and the US** (Las Vegas — MGM Resorts International)
-- 🎨 Started as a **Product Designer** — promoted to PM at Warren (fintech)
-- 🎓 **UFRGS** (Visual Design) · **St. John's University, NYC** (Graphic Design) · **PUC-RS** (MBA, E-commerce & Digital Business)
-- 📜 Kanban System Design (KMP I) · Agile Manager · OKR Certified
+I write about product and AI, in Portuguese, on [LinkedIn](https://www.linkedin.com/in/jessgarbin).
